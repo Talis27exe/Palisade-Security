@@ -1,29 +1,49 @@
-@view-transition {
-    navigation: auto;
+
+/* =========================
+   FLOOD PAGE TRANSITION
+   ========================= */
+
+:root {
+    --flood-color: #426b88;
+    --flood-duration: 450ms;
 }
 
-::view-transition-old(root) {
-    animation: none;
+#page-transition {
+    position: fixed;
+    inset: -15% -10%;
+    width: 120%;
+    height: 130%;
+    background: var(--flood-color);
+    z-index: 99999;
+    pointer-events: none;
+
+    transform: translateY(120%);
+    border-radius: 50% 50% 0 0 / 8% 8% 0 0;
+
+    transition:
+        transform var(--flood-duration)
+        cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-::view-transition-new(root) {
-    animation: reveal 1s ease-in-out both;
+/* Cover current page */
+#page-transition.cover {
+    transform: translateY(0);
+    pointer-events: all;
 }
 
-::view-transition-group(root) {
-    animation-duration: 1s;
+/* Reveal next page */
+#page-transition.reveal {
+    transform: translateY(-120%);
 }
 
-html::view-transition {
-    background: #426b88;
+/* Prevent flashing on arrival */
+html.transition-arriving #page-transition {
+    transform: translateY(0);
+    transition: none;
 }
 
-@keyframes reveal {
-    0%, 50% {
-        clip-path: inset(100% 0 0 0);
-    }
-
-    100% {
-        clip-path: inset(0 0 0 0);
+@media (prefers-reduced-motion: reduce) {
+    #page-transition {
+        display: none;
     }
 }
