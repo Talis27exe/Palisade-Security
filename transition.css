@@ -4,7 +4,7 @@
    ========================= */
 
 :root {
-    --flood-color: #FFFFFF;
+    --flood-color: #191919;
     --flood-duration: 900ms;
 }
 
@@ -18,7 +18,7 @@
     pointer-events: none;
 
     transform: translateY(120%);
-    border-radius: 50% 50% 0 0 / 8% 8% 0 0;
+    border-radius: 50% 50% 0 0 / 25% 25% 0 0;
 
     transition:
         transform var(--flood-duration)
