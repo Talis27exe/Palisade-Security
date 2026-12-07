@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--
+    Author: Cole Anderson
+    Date: December 6, 2026
+    Project: PALISADE Security
+    Course: CMIS 410
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover the mission, vision, and principles behind PALISADE Security.">
+
+    <title>PALISADE | Contact</title>
+
+    <link rel="stylesheet" href="style2.css">
+    <link rel="icon" href="images/logo-icon.webp">
+</head>
+
+<!-- Header and Navigation -->
+<body>   
+   <header class="secondary-header smart-header">
+
+        <button class="menu-button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+            ☰
+        </button>
+
+        <a href="index.html" class="home-button">
+            <img src="images/logo-icon.webp" alt="Back to home">
+        </a>
+
+        <nav class="navigation" id="main-navigation"
+             aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+	<script src="script.js"></script> <!-- Java link -->
+
+	<main>
+
+    <!-- Contact Hero -->
+    <section class="hero contact-hero">
+
+        <img class="hero-image"
+             src="images/Homeshield.png"
+             alt="Modern corporate building at dusk">
+
+        <div class="hero-content-center">
+
+            <p class="eyebrow">CONNECT WITH PALISADE</p>
+
+            <h1>PROTECTION STARTS HERE.</h1>
+
+            <p class="hero-description">
+                Your security begins with a conversation.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Information and Consultation Form -->
+    <section class="contact-section">
+
+        <!-- Company Contact Information -->
+        <div class="contact-information">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>LET'S DISCUSS YOUR SECURITY.</h2>
+
+            <p class="contact-description">
+                Whether you're protecting your home,
+                your business, or your community,
+                PALISADE is committed to helping you
+                find the right security solution.
+            </p>
+
+            <div class="contact-detail">
+
+                <h3>CALL US</h3>
+
+                <a href="tel:+14025550142">
+                    (402) 555-0142
+                </a>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <h3>EMAIL US</h3>
+
+                <a href="mailto:contact@palisade.example">
+                    contact@palisade.example
+                </a>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <h3>BUSINESS HOURS</h3>
+
+                <p>Monday – Friday</p>
+                <p>8:00 AM – 5:00 PM CST</p>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <h3>OUR COMMITMENT</h3>
+
+                <p>
+                    Professional service. Intelligent solutions.
+                    Uncompromising integrity.
+                </p>
+
+            </div>
+			            <div class="contact-detail">
+
+                <h3>Safety Training</h3>
+				<p> See the National Safety Council for more solutions and safety training.</p>
+                <a href="https://www.nsc.org/safety-training"
+					   target="_blank"
+					   rel="noopener noreferrer">
+					www.nsc.org
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Consultation Form -->
+        <div class="contact-form-container">
+
+            <p class="eyebrow">YOUR FIRST STEP</p>
+
+            <h2>REQUEST A CONSULTATION.</h2>
+
+            <p class="form-description">
+                Complete the form below to explore
+                your security options.
+            </p>
+
+            <form class="contact-form" id="contact-form">
+
+                <!-- Name Fields -->
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="first-name">First Name *</label>
+
+                        <input type="text"
+                               id="first-name"
+                               name="first-name"
+                               placeholder="First name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">Last Name *</label>
+
+                        <input type="text"
+                               id="last-name"
+                               name="last-name"
+                               placeholder="Last name"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Fields -->
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Email address"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="Phone number">
+                    </div>
+
+                </div>
+
+
+                <!-- Service Selection -->
+                <div class="form-group">
+
+                    <label for="service">
+                        Service of Interest *
+                    </label>
+
+                    <select id="service"
+                            name="service"
+                            required>
+
+                        <option value="">Select a service</option>
+
+                        <option value="home-shield">
+                            Home Shield
+                        </option>
+
+                        <option value="business-watch">
+                            Business Watch
+                        </option>
+
+                        <option value="neighborhood-patrol">
+                            Neighborhood Patrol
+                        </option>
+
+                        <option value="technology">
+                            Technology Solutions
+                        </option>
+
+                        <option value="general">
+                            General Inquiry
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Preferred Contact Method -->
+                <fieldset class="contact-method">
+
+                    <legend>Preferred Contact Method</legend>
+
+                    <label class="choice-label">
+                        <input type="radio"
+                               name="contact-method"
+                               value="email"
+                               checked>
+                        Email
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="radio"
+                               name="contact-method"
+                               value="phone">
+                        Phone
+                    </label>
+
+                </fieldset>
+
+
+                <!-- Message Field -->
+                <div class="form-group">
+
+                    <label for="message">How Can We Help? *</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              placeholder="Tell us about your security needs..."
+                              required></textarea>
+
+                </div>
+
+
+                <!-- Educational Project Notice -->
+                <label class="choice-label">
+
+                    <input type="checkbox"
+                           name="acknowledgment"
+                           required>
+
+                    I understand that this is an educational
+                    demonstration and no information will be sent.
+
+                </label>
+
+                <p class="form-notice">
+                    Please use fictional information when testing.
+                    Fields marked with * are required.
+                </p>
+
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-button">
+                    REQUEST CONSULTATION
+                </button>
+
+                <p id="form-status"
+                   role="status"
+                   class="form-status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+	</main>
+
+	<!-- Website Footer -->
+	<footer class="site-footer">
+
+		<a href="index.html">
+			<img class="footer-logo"
+				 src="images/logo-stacked.webp"
+				 alt="PALISADE Security">
+		</a>
+
+		<p class="footer-tagline">
+			YOUR SECURITY. OUR MISSION.
+		</p>
+
+		<nav class="footer-navigation" aria-label="Footer navigation">
+			<a href="index.html">HOME</a>
+			<a href="services.html">SERVICES</a>
+			<a href="about.html">ABOUT</a>
+			<a href="contact.html">CONTACT</a>
+		</nav>
+
+		<div class="footer-contact">
+			<a href="tel:+14025550142">
+				(402) 555-0142
+			</a>
+
+			<a href="mailto:contact@palisade.example">
+				contact@palisade.example
+			</a>
+		</div>
+
+		<div class="footer-bottom">
+			<p>
+				&copy; 2026 PALISADE SECURITY |
+				EDUCATIONAL PROJECT
+			</p>
+		</div>
+
+	</footer>
+</body>
+</html>
