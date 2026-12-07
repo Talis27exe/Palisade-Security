@@ -1,0 +1,29 @@
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root) {
+    animation: none;
+}
+
+::view-transition-new(root) {
+    animation: reveal 1s ease-in-out both;
+}
+
+::view-transition-group(root) {
+    animation-duration: 1s;
+}
+
+html::view-transition {
+    background: #426b88;
+}
+
+@keyframes reveal {
+    0%, 50% {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(0 0 0 0);
+    }
+}
