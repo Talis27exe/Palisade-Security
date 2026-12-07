@@ -4,8 +4,8 @@
    ========================= */
 
 :root {
-    --flood-color: #426b88;
-    --flood-duration: 450ms;
+    --flood-color: #FFFFFF;
+    --flood-duration: 900ms;
 }
 
 #page-transition {
