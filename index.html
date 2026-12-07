@@ -16,6 +16,19 @@
 
     <title>PALISADE | Intelligent Security Solutions</title>
 
+	
+<script>
+    if (
+        sessionStorage.getItem("pageTransition") &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+        document.documentElement.classList.add(
+            "transition-arriving"
+        );
+    }
+</script>
+
+	
     <link rel="stylesheet" href="style.css">
 	<link rel="stylesheet" href="transition.css">
     <link rel="icon" href="images/logo-icon.webp">
